@@ -1,0 +1,8 @@
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.0   3820  2756 hvc0     Sl+  05:26   0:00 /init
+root           5  0.0  0.0   3852  2448 hvc0     Sl+  05:26   0:00 plan9 --control-socket 6 --log-level 4 --server-fd 7 --pipe-fd 9 --log-truncate
+root           8  0.0  0.0   3824  1492 ?        Ss   05:26   0:00 /init
+root           9  0.0  0.0   3892  1560 ?        S    05:26   0:00 /init
+amit          10  0.0  0.0   6268  5540 pts/0    Ss   05:26   0:00 -bash
+amit         184  0.0  0.0   7160  4324 pts/0    R+   05:47   0:00 ps aux
+amit         185  0.0  0.0  16304  7764 pts/0    S+   05:47   0:00 head -20
