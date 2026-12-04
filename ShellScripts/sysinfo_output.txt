@@ -1,0 +1,9 @@
+===== Amit Raturi | 2601201026 | Fri Dec  4 13:05:58 UTC 2026 =====
+CPU: Intel(R) Core(TM) 5 205H
+Cores: 12
+Memory total: 7.6Gi, used: 467Mi
+Top 3 processes by CPU:
+0.0%  -bash
+0.0%  /init
+0.0%  /init
+Report generated successfully.
