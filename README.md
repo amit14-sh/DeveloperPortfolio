@@ -25,5 +25,5 @@ chmod +x ShellScripts/*.sh
 ## Connect with me
 
 - GitHub: [amit14-sh](https://github.com/amit14-sh)
-- LinkedIn: [Amit Raturi](https://www.linkedin.com/in/amit-raturi-4b33a4431
+- LinkedIn: [Amit Raturi](https://www.linkedin.com/in/amit-raturi-4b33a4431)
 
