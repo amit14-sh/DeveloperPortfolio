@@ -27,3 +27,17 @@ chmod +x ShellScripts/*.sh
 - GitHub: [amit14-sh](https://github.com/amit14-sh)
 - LinkedIn: [Amit Raturi](https://www.linkedin.com/in/amit-raturi-4b33a4431)
 
+
+## Screenshots
+
+**Backup script demo**
+
+![Backup demo](Screenshots/backup_demo.png)
+
+**GitHub profile**
+
+![GitHub profile](Screenshots/github_profile.png)
+
+**LinkedIn profile**
+
+![LinkedIn profile](Screenshots/linkedin_profile.png)
